@@ -526,7 +526,7 @@ final class OpenAIRealtimeService: NSObject, ObservableObject {
         guard (200...299).contains(http.statusCode) else {
             throw AppError.networkError(extractErrorMessage(from: data) ?? "HTTP \(http.statusCode)")
         }
-        let dto = try JSONDecoder().decode(AssistResponseDTO.self, from: data)
+        let dto = try Self.decodeAssistDTO(from: data)
         return AssistResponse(
             transcript: textOverride,
             responseText: dto.responseText,
@@ -552,7 +552,7 @@ final class OpenAIRealtimeService: NSObject, ObservableObject {
         guard (200...299).contains(http.statusCode) else {
             throw AppError.networkError(extractErrorMessage(from: data) ?? "HTTP \(http.statusCode)")
         }
-        let dto = try JSONDecoder().decode(AssistResponseDTO.self, from: data)
+        let dto = try Self.decodeAssistDTO(from: data)
         return AssistResponse(transcript: dto.transcript, responseText: dto.responseText, audioBase64: dto.audioBase64)
     }
 
@@ -582,7 +582,7 @@ final class OpenAIRealtimeService: NSObject, ObservableObject {
         guard (200...299).contains(http.statusCode) else {
             throw AppError.networkError(extractErrorMessage(from: data) ?? "HTTP \(http.statusCode)")
         }
-        let dto = try JSONDecoder().decode(AssistResponseDTO.self, from: data)
+        let dto = try Self.decodeAssistDTO(from: data)
         return AssistResponse(
             transcript: dto.transcript.isEmpty ? promptText : dto.transcript,
             responseText: dto.responseText,
@@ -615,7 +615,7 @@ final class OpenAIRealtimeService: NSObject, ObservableObject {
             throw AppError.networkError(extractErrorMessage(from: data) ?? "HTTP \(http.statusCode)")
         }
 
-        let dto = try JSONDecoder().decode(AssistResponseDTO.self, from: data)
+        let dto = try Self.decodeAssistDTO(from: data)
         guard let audioBase64 = dto.audioBase64, !audioBase64.isEmpty else {
             throw AppError.ttsFailed("Proxy returned empty audio")
         }
@@ -1013,10 +1013,18 @@ private struct AssistResponseDTO: Decodable {
     let transcript:   String
     let responseText: String
     let audioBase64:  String?
+
     enum CodingKeys: String, CodingKey {
         case transcript
         case responseText = "response_text"
         case audioBase64  = "audio_base64"
+    }
+
+    init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        transcript  = (try? container.decode(String.self, forKey: .transcript)) ?? ""
+        responseText = (try? container.decode(String.self, forKey: .responseText)) ?? ""
+        audioBase64  = try? container.decode(String.self, forKey: .audioBase64)
     }
 }
 
@@ -1028,4 +1036,27 @@ private struct AssistResponse {
 
 private extension UserProfile.Language {
     var openAITranscriptionLanguageCode: String { self == .kazakh ? "kk" : "ru" }
+}
+
+// MARK: - Safe DTO decoding
+
+private extension OpenAIRealtimeService {
+    static func decodeAssistDTO(from data: Data) throws -> AssistResponseDTO {
+        do {
+            let dto = try JSONDecoder().decode(AssistResponseDTO.self, from: data)
+            // Guard against empty response_text even when decoding succeeds
+            guard !dto.responseText.isEmpty else {
+                let raw = String(data: data, encoding: .utf8) ?? "<binary>"
+                print("OpenAIRealtimeService: proxy returned empty response_text. Raw: \(raw.prefix(500))")
+                throw AppError.assistantResponseFailed("Proxy returned empty response")
+            }
+            return dto
+        } catch let error as AppError {
+            throw error
+        } catch {
+            let raw = String(data: data, encoding: .utf8) ?? "<binary>"
+            print("OpenAIRealtimeService: DTO decode failed. Error: \(error). Raw: \(raw.prefix(500))")
+            throw AppError.assistantResponseFailed("Unexpected proxy response format")
+        }
+    }
 }
