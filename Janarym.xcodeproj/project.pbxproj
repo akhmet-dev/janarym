@@ -1,0 +1,880 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0D492C4D39C04BD1A79FCE42 /* Secrets.example.plist in Resources */ = {isa = PBXBuildFile; fileRef = 4D0AC768BA974343A0D9D3D8 /* Secrets.example.plist */; };
+		1C52ADBD2F76302D00CE22C8 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = FB00001234567890ABCDEF02 /* FirebaseAuth */; };
+		1C52ADBE2F76302D00CE22C8 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = FB00001234567890ABCDEF03 /* FirebaseFirestore */; };
+		1C52ADBF2F76302D00CE22C8 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = FB00001234567890ABCDEF04 /* FirebaseStorage */; };
+		1CBCA979FD744856A6B2C758 /* AppLifecycleCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D53F299A624506BCDCCAF0 /* AppLifecycleCoordinator.swift */; };
+		1CD614CE2F700FBC00837B68 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CD614CD2F700FBC00837B68 /* LocationService.swift */; };
+		259A8432B25B40A4B6EF7E61 /* AssistantCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E17C54E58BCC433087DFBC67 /* AssistantCoordinator.swift */; };
+		3265B8A94CAC43AF806A2597 /* LanguageResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = E839551770A748E899B7F649 /* LanguageResolver.swift */; };
+		3487AED7E6DE4678B3C4BFD4 /* CameraService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2D8B55AD71C42E5BE862F10 /* CameraService.swift */; };
+		3E0D302E7D4541EAAE70EFA4 /* PermissionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA64156E6B0D4A5994542C18 /* PermissionManager.swift */; };
+		4C15E6BBD1E14E37B7BBE14F /* PermissionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E28C43CE908457394FF752D /* PermissionsView.swift */; };
+		5FADFAF4DDAC43AA89ACB6A2 /* StringNormalizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 899A132762604455B150A5C1 /* StringNormalizer.swift */; };
+		69CF0799AC9D4A7A995C0855 /* SpeechSynthesizerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED18CF3872CB4B8DB7E9697D /* SpeechSynthesizerService.swift */; };
+		A2E14F24B9324C3486EBD242 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69B4BFE10EBA4B86B66EDCF0 /* AppConfig.swift */; };
+		AFE3195F2CCD45B4A7D6F634 /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0456D11415C4EC380519A7E /* CameraPreviewView.swift */; };
+		AUTH003CC00000003CCDD0003 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AUTH001AA00000001AABB0001 /* LoginView.swift */; };
+		AUTH004DD00000004DDEE0004 /* ApplicationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AUTH002BB00000002BBCC0002 /* ApplicationView.swift */; };
+		AUTH006FF00000006FF000006 /* PendingApprovalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AUTH005EE00000005EEFF0005 /* PendingApprovalView.swift */; };
+		B6331FEA89B14983A0C1175A /* Secrets.plist in Resources */ = {isa = PBXBuildFile; fileRef = BE1B1616CBFA4FE69C0660C0 /* Secrets.plist */; };
+		BBA1B2E8E9E04829819B923D /* JanarymApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 913554885FF7475597B94D70 /* JanarymApp.swift */; };
+		BLEL002BB00000002BBCC002 /* BLELinkingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BLEL001AA00000001AABB001 /* BLELinkingService.swift */; };
+		C63760F0FC0449F8A18EC006 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 228BDA2964DF417F81596768 /* RootView.swift */; };
+		C87F745868B74A8FA8147061 /* AssistantMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 889D4C29B66D452987096582 /* AssistantMode.swift */; };
+		CHLD002BB00000002BBCC002 /* ChildMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CHLD001AA00000001AABB001 /* ChildMainView.swift */; };
+		D709F964124B46FABE81A422 /* AppError.swift in Sources */ = {isa = PBXBuildFile; fileRef = F681F8C9B6964FA1A81BCF10 /* AppError.swift */; };
+		DASH003CC00000003CCDD0003 /* AdminDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DASH001AA00000001AABB0001 /* AdminDashboardView.swift */; };
+		DASH004DD00000004DDEE0004 /* MentorDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DASH002BB00000002BBCC0002 /* MentorDashboardView.swift */; };
+		DASH006FF00000006FF000006 /* CreateUserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DASH005EE00000005EEFF0005 /* CreateUserView.swift */; };
+		DF862E8102F4475081F71BDA /* AudioSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E44A8D388464155BF46B6C1 /* AudioSessionManager.swift */; };
+		E23A9D72226E4CFDAB7465BA /* ModesSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CA9433B2617453FB3CC34CF /* ModesSheetView.swift */; };
+		ESP32002BB00000002BBCC002 /* ESP32CameraService.swift in Sources */ = {isa = PBXBuildFile; fileRef = ESP32001AA00000001AABB001 /* ESP32CameraService.swift */; };
+		FA01234567890ABCDEF01234 /* OnboardingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA12345678901ABCDEF01234 /* OnboardingStore.swift */; };
+		FA01234567890ABCDEF05678 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA12345678901ABCDEF05678 /* OnboardingView.swift */; };
+		FB00001234567890ABCDEF11 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB00001234567890ABCDEF08 /* AuthService.swift */; };
+		FB00001234567890ABCDEF12 /* FirestoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB00001234567890ABCDEF09 /* FirestoreService.swift */; };
+		FB00001234567890ABCDEF13 /* StorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB00001234567890ABCDEF10 /* StorageService.swift */; };
+		FB00001234567890ABCDEF16 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = FB00001234567890ABCDEF15 /* GoogleService-Info.plist */; };
+		FBAH002BB00000002BBCC0002 /* AuthServiceHolder.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBAH001AA00000001AABB0001 /* AuthServiceHolder.swift */; };
+		FMLY002BB00000002BBCC002 /* FamilyLinkingViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = FMLY001AA00000001AABB001 /* FamilyLinkingViews.swift */; };
+		HAPT002BB00000002BBCC002 /* HapticService.swift in Sources */ = {isa = PBXBuildFile; fileRef = HAPT001AA00000001AABB001 /* HapticService.swift */; };
+		JVCE002BB00000002BBCC002 /* JanarymVoice.swift in Sources */ = {isa = PBXBuildFile; fileRef = JVCE001AA00000001AABB001 /* JanarymVoice.swift */; };
+		MEDBLD001AAA0001AABB0001 /* MedCardModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = MEDCRD001AAA0001AABB0001 /* MedCardModel.swift */; };
+		MEDBLD002BBB0002BBCC0002 /* MedicationModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = MEDCRD002BBB0002BBCC0002 /* MedicationModel.swift */; };
+		MEDBLD003CCC0003CCDD0003 /* MedCardRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = MEDCRD003CCC0003CCDD0003 /* MedCardRepository.swift */; };
+		MEDBLD004DDD0004DDEE0004 /* MedCardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = MEDCRD004DDD0004DDEE0004 /* MedCardViewModel.swift */; };
+		MEDBLD005EEE0005EEFF0005 /* EmergencyOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MEDCRD005EEE0005EEFF0005 /* EmergencyOverlayView.swift */; };
+		MEDBLD006FFF0006FF000006 /* MedCardScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = MEDCRD006FFF0006FF000006 /* MedCardScreen.swift */; };
+		MEDBLD007AAA0007AABB0007 /* MedicationScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MEDCRD007AAA0007AABB0007 /* MedicationScanView.swift */; };
+		OAIRT002BB00000002BBCC002 /* OpenAIRealtimeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = OAIRT001AA00000001AABB001 /* OpenAIRealtimeService.swift */; };
+		PRES002BB00000002BBCC0002 /* UserPresenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = PRES001AA00000001AABB0001 /* UserPresenceService.swift */; };
+		PRES004DD00000004DDEE0004 /* SOSManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = PRES003CC00000003CCDD0003 /* SOSManager.swift */; };
+		SETT002BB00000002BBCC002 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SETT001AA00000001AABB001 /* SettingsView.swift */; };
+		SK001AA00000001AABB0001 /* Janarym.storekit in Resources */ = {isa = PBXBuildFile; fileRef = SK001BB00000001BBCC0001 /* Janarym.storekit */; };
+		SUB002BB00000002BBCC0002 /* SubscriptionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = SUB001AA00000001AABB0001 /* SubscriptionManager.swift */; };
+		SUB004DD00000004DDEE0004 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SUB003CC00000003CCDD0003 /* PaywallView.swift */; };
+		VCMD002BB00000002BBCC002 /* VoiceCommandService.swift in Sources */ = {isa = PBXBuildFile; fileRef = VCMD001AA00000001AABB001 /* VoiceCommandService.swift */; };
+		WR00001234567890ABCDEF03 /* WebRTC in Frameworks */ = {isa = PBXBuildFile; productRef = WR00001234567890ABCDEF02 /* WebRTC */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1CD614CD2F700FBC00837B68 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		228BDA2964DF417F81596768 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		4D0AC768BA974343A0D9D3D8 /* Secrets.example.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Secrets.example.plist; sourceTree = "<group>"; };
+		69B4BFE10EBA4B86B66EDCF0 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		889D4C29B66D452987096582 /* AssistantMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantMode.swift; sourceTree = "<group>"; };
+		899A132762604455B150A5C1 /* StringNormalizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StringNormalizer.swift; sourceTree = "<group>"; };
+		8CA9433B2617453FB3CC34CF /* ModesSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModesSheetView.swift; sourceTree = "<group>"; };
+		8E28C43CE908457394FF752D /* PermissionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsView.swift; sourceTree = "<group>"; };
+		8E44A8D388464155BF46B6C1 /* AudioSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSessionManager.swift; sourceTree = "<group>"; };
+		913554885FF7475597B94D70 /* JanarymApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JanarymApp.swift; sourceTree = "<group>"; };
+		A08C6043DCA5471A9E7375A8 /* Janarym.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Janarym.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AUTH001AA00000001AABB0001 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		AUTH002BB00000002BBCC0002 /* ApplicationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationView.swift; sourceTree = "<group>"; };
+		AUTH005EE00000005EEFF0005 /* PendingApprovalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PendingApprovalView.swift; sourceTree = "<group>"; };
+		B4D53F299A624506BCDCCAF0 /* AppLifecycleCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLifecycleCoordinator.swift; sourceTree = "<group>"; };
+		BE1B1616CBFA4FE69C0660C0 /* Secrets.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Secrets.plist; sourceTree = "<group>"; };
+		BLEL001AA00000001AABB001 /* BLELinkingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BLELinkingService.swift; path = Janarym/Services/BLE/BLELinkingService.swift; sourceTree = SOURCE_ROOT; };
+		C6AFC3E4A4F44192A62451C6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		CHLD001AA00000001AABB001 /* ChildMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChildMainView.swift; path = Janarym/Features/Child/ChildMainView.swift; sourceTree = SOURCE_ROOT; };
+		D0456D11415C4EC380519A7E /* CameraPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreviewView.swift; sourceTree = "<group>"; };
+		DASH001AA00000001AABB0001 /* AdminDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminDashboardView.swift; sourceTree = "<group>"; };
+		DASH002BB00000002BBCC0002 /* MentorDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MentorDashboardView.swift; path = Janarym/Features/Mentor/MentorDashboardView.swift; sourceTree = SOURCE_ROOT; };
+		DASH005EE00000005EEFF0005 /* CreateUserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateUserView.swift; sourceTree = "<group>"; };
+		E17C54E58BCC433087DFBC67 /* AssistantCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantCoordinator.swift; sourceTree = "<group>"; };
+		E839551770A748E899B7F649 /* LanguageResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguageResolver.swift; sourceTree = "<group>"; };
+		EA64156E6B0D4A5994542C18 /* PermissionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionManager.swift; sourceTree = "<group>"; };
+		ED18CF3872CB4B8DB7E9697D /* SpeechSynthesizerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechSynthesizerService.swift; sourceTree = "<group>"; };
+		ESP32001AA00000001AABB001 /* ESP32CameraService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ESP32CameraService.swift; path = Janarym/Services/ESP32Camera/ESP32CameraService.swift; sourceTree = SOURCE_ROOT; };
+		F2D8B55AD71C42E5BE862F10 /* CameraService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraService.swift; sourceTree = "<group>"; };
+		F681F8C9B6964FA1A81BCF10 /* AppError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppError.swift; sourceTree = "<group>"; };
+		FA12345678901ABCDEF01234 /* OnboardingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingStore.swift; sourceTree = "<group>"; };
+		FA12345678901ABCDEF05678 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		FB00001234567890ABCDEF08 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AuthService.swift; path = Janarym/Services/Firebase/AuthService.swift; sourceTree = SOURCE_ROOT; };
+		FB00001234567890ABCDEF09 /* FirestoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FirestoreService.swift; path = Janarym/Services/Firebase/FirestoreService.swift; sourceTree = SOURCE_ROOT; };
+		FB00001234567890ABCDEF10 /* StorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StorageService.swift; path = Janarym/Services/Firebase/StorageService.swift; sourceTree = SOURCE_ROOT; };
+		FB00001234567890ABCDEF15 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "GoogleService-Info.plist"; path = "Janarym/App/GoogleService-Info.plist"; sourceTree = SOURCE_ROOT; };
+		FBAH001AA00000001AABB0001 /* AuthServiceHolder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AuthServiceHolder.swift; path = Janarym/Services/Firebase/AuthServiceHolder.swift; sourceTree = SOURCE_ROOT; };
+		FMLY001AA00000001AABB001 /* FamilyLinkingViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FamilyLinkingViews.swift; path = Janarym/Features/Family/FamilyLinkingViews.swift; sourceTree = SOURCE_ROOT; };
+		HAPT001AA00000001AABB001 /* HapticService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HapticService.swift; path = Janarym/Core/Haptic/HapticService.swift; sourceTree = SOURCE_ROOT; };
+		JVCE001AA00000001AABB001 /* JanarymVoice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = JanarymVoice.swift; path = Janarym/Core/Personality/JanarymVoice.swift; sourceTree = SOURCE_ROOT; };
+		MEDCRD001AAA0001AABB0001 /* MedCardModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MedCardModel.swift; path = Janarym/Features/MedCard/Models/MedCardModel.swift; sourceTree = SOURCE_ROOT; };
+		MEDCRD002BBB0002BBCC0002 /* MedicationModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MedicationModel.swift; path = Janarym/Features/MedCard/Models/MedicationModel.swift; sourceTree = SOURCE_ROOT; };
+		MEDCRD003CCC0003CCDD0003 /* MedCardRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MedCardRepository.swift; path = Janarym/Features/MedCard/Services/MedCardRepository.swift; sourceTree = SOURCE_ROOT; };
+		MEDCRD004DDD0004DDEE0004 /* MedCardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MedCardViewModel.swift; path = Janarym/Features/MedCard/ViewModels/MedCardViewModel.swift; sourceTree = SOURCE_ROOT; };
+		MEDCRD005EEE0005EEFF0005 /* EmergencyOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = EmergencyOverlayView.swift; path = Janarym/Features/MedCard/Views/EmergencyOverlayView.swift; sourceTree = SOURCE_ROOT; };
+		MEDCRD006FFF0006FF000006 /* MedCardScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MedCardScreen.swift; path = Janarym/Features/MedCard/Views/MedCardScreen.swift; sourceTree = SOURCE_ROOT; };
+		MEDCRD007AAA0007AABB0007 /* MedicationScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MedicationScanView.swift; path = Janarym/Features/MedCard/Views/MedicationScanView.swift; sourceTree = SOURCE_ROOT; };
+		OAIRT001AA00000001AABB001 /* OpenAIRealtimeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OpenAIRealtimeService.swift; path = Janarym/Services/OpenAI/OpenAIRealtimeService.swift; sourceTree = SOURCE_ROOT; };
+		PRES001AA00000001AABB0001 /* UserPresenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = UserPresenceService.swift; path = Janarym/Services/Presence/UserPresenceService.swift; sourceTree = SOURCE_ROOT; };
+		PRES003CC00000003CCDD0003 /* SOSManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SOSManager.swift; path = Janarym/Services/Presence/SOSManager.swift; sourceTree = SOURCE_ROOT; };
+		SETT001AA00000001AABB001 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = Janarym/Features/Settings/SettingsView.swift; sourceTree = SOURCE_ROOT; };
+		SK001BB00000001BBCC0001 /* Janarym.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; name = Janarym.storekit; path = Janarym/Resources/Janarym.storekit; sourceTree = SOURCE_ROOT; };
+		SUB001AA00000001AABB0001 /* SubscriptionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionManager.swift; sourceTree = "<group>"; };
+		SUB003CC00000003CCDD0003 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		VCMD001AA00000001AABB001 /* VoiceCommandService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VoiceCommandService.swift; path = Janarym/Services/VoiceCommand/VoiceCommandService.swift; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EB60A09F570B4DDA9134E7F2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C52ADBF2F76302D00CE22C8 /* FirebaseStorage in Frameworks */,
+				WR00001234567890ABCDEF03 /* WebRTC in Frameworks */,
+				1C52ADBE2F76302D00CE22C8 /* FirebaseFirestore in Frameworks */,
+				1C52ADBD2F76302D00CE22C8 /* FirebaseAuth in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		165AD139937D4D4FA1844915 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				69B4BFE10EBA4B86B66EDCF0 /* AppConfig.swift */,
+				8E44A8D388464155BF46B6C1 /* AudioSessionManager.swift */,
+				F681F8C9B6964FA1A81BCF10 /* AppError.swift */,
+				889D4C29B66D452987096582 /* AssistantMode.swift */,
+				E839551770A748E899B7F649 /* LanguageResolver.swift */,
+				899A132762604455B150A5C1 /* StringNormalizer.swift */,
+				PERSGRP0000001AABB0001 /* Personality */,
+				HAPTGRP0000001AABB0001 /* Haptic */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		22A98D35674C4D2D9772CC03 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				6BEC0FACBAFC4B7C9A6DF1C1 /* OpenAI */,
+				FDC7D01BE5224383A9F07A92 /* Speech */,
+				FB00001234567890ABCDEF14 /* Firebase */,
+				SUB006FF00000006FF000006 /* Subscription */,
+				PRES005EE00000005EEFF0005 /* Presence */,
+				VCMDGRP0000001AABB0001 /* VoiceCommand */,
+				BLEGRP0000001AABB00001 /* BLE */,
+				ESP32GRP000001AABB00001 /* ESP32Camera */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		3B491DDEA3704D33ABBF7188 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				C6AFC3E4A4F44192A62451C6 /* Info.plist */,
+				BE1B1616CBFA4FE69C0660C0 /* Secrets.plist */,
+				4D0AC768BA974343A0D9D3D8 /* Secrets.example.plist */,
+				SK001BB00000001BBCC0001 /* Janarym.storekit */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		6BEC0FACBAFC4B7C9A6DF1C1 /* OpenAI */ = {
+			isa = PBXGroup;
+			children = (
+				OAIRT001AA00000001AABB001 /* OpenAIRealtimeService.swift */,
+			);
+			path = OpenAI;
+			sourceTree = "<group>";
+		};
+		7F5F4EA153C54924AE373C3F /* Assistant */ = {
+			isa = PBXGroup;
+			children = (
+				E17C54E58BCC433087DFBC67 /* AssistantCoordinator.swift */,
+			);
+			path = Assistant;
+			sourceTree = "<group>";
+		};
+		83F951D98C3B4056BC5823BF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A08C6043DCA5471A9E7375A8 /* Janarym.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8F7A7071412642718E56F48E /* Janarym */ = {
+			isa = PBXGroup;
+			children = (
+				C2377FD2DB07493BAEF51497 /* App */,
+				165AD139937D4D4FA1844915 /* Core */,
+				B2586BC00DD8404BB4D62451 /* Features */,
+				22A98D35674C4D2D9772CC03 /* Services */,
+				3B491DDEA3704D33ABBF7188 /* Resources */,
+			);
+			path = Janarym;
+			sourceTree = "<group>";
+		};
+		AUTHGRP00000001AABB0001 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				AUTH001AA00000001AABB0001 /* LoginView.swift */,
+				AUTH002BB00000002BBCC0002 /* ApplicationView.swift */,
+				AUTH005EE00000005EEFF0005 /* PendingApprovalView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		B2586BC00DD8404BB4D62451 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				VR0003CC00000003CCDD0003 /* VR */,
+				DA1758FAB7C14ED6854FCCA2 /* Camera */,
+				BA7D3F839A5E4BA3B1B36E7E /* Permissions */,
+				7F5F4EA153C54924AE373C3F /* Assistant */,
+				BD30288E64B3407F82F3A014 /* Modes */,
+				FA99887766554433AABBCCDD /* Onboarding */,
+				SUB005EE00000005EEFF0005 /* Subscription */,
+				AUTHGRP00000001AABB0001 /* Auth */,
+				DASHGRP00000001AABB0001 /* Dashboard */,
+				MENT001AA00000001AABB0001 /* Mentor */,
+				FMLYGRP00000001AABB0001 /* Family */,
+				MEDGRP000ROOT00000000000 /* MedCard */,
+				SETTGRP00000001AABB0001 /* Settings */,
+				CHLDGRP00000001AABB0001 /* Child */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		BA7D3F839A5E4BA3B1B36E7E /* Permissions */ = {
+			isa = PBXGroup;
+			children = (
+				EA64156E6B0D4A5994542C18 /* PermissionManager.swift */,
+				8E28C43CE908457394FF752D /* PermissionsView.swift */,
+			);
+			path = Permissions;
+			sourceTree = "<group>";
+		};
+		BD30288E64B3407F82F3A014 /* Modes */ = {
+			isa = PBXGroup;
+			children = (
+				8CA9433B2617453FB3CC34CF /* ModesSheetView.swift */,
+				1CD614CD2F700FBC00837B68 /* LocationService.swift */,
+			);
+			path = Modes;
+			sourceTree = "<group>";
+		};
+		BE9231BF2F7E8E9D00882312 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		BLEGRP0000001AABB00001 /* BLE */ = {
+			isa = PBXGroup;
+			children = (
+				BLEL001AA00000001AABB001 /* BLELinkingService.swift */,
+			);
+			name = BLE;
+			path = Janarym/Services/BLE;
+			sourceTree = SOURCE_ROOT;
+		};
+		C2377FD2DB07493BAEF51497 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				913554885FF7475597B94D70 /* JanarymApp.swift */,
+				FB00001234567890ABCDEF15 /* GoogleService-Info.plist */,
+				228BDA2964DF417F81596768 /* RootView.swift */,
+				B4D53F299A624506BCDCCAF0 /* AppLifecycleCoordinator.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		CHLDGRP00000001AABB0001 /* Child */ = {
+			isa = PBXGroup;
+			children = (
+				CHLD001AA00000001AABB001 /* ChildMainView.swift */,
+			);
+			name = Child;
+			path = Janarym/Features/Child;
+			sourceTree = SOURCE_ROOT;
+		};
+		DA1758FAB7C14ED6854FCCA2 /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				F2D8B55AD71C42E5BE862F10 /* CameraService.swift */,
+				D0456D11415C4EC380519A7E /* CameraPreviewView.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		DASHGRP00000001AABB0001 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				DASH001AA00000001AABB0001 /* AdminDashboardView.swift */,
+				DASH005EE00000005EEFF0005 /* CreateUserView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		ESP32GRP000001AABB00001 /* ESP32Camera */ = {
+			isa = PBXGroup;
+			children = (
+				ESP32001AA00000001AABB001 /* ESP32CameraService.swift */,
+			);
+			name = ESP32Camera;
+			path = Janarym/Services/ESP32Camera;
+			sourceTree = SOURCE_ROOT;
+		};
+		F8E8FC86022D4A5F99B04BF5 = {
+			isa = PBXGroup;
+			children = (
+				8F7A7071412642718E56F48E /* Janarym */,
+				83F951D98C3B4056BC5823BF /* Products */,
+				BE9231BF2F7E8E9D00882312 /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		FA99887766554433AABBCCDD /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				FA12345678901ABCDEF01234 /* OnboardingStore.swift */,
+				FA12345678901ABCDEF05678 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		FB00001234567890ABCDEF14 /* Firebase */ = {
+			isa = PBXGroup;
+			children = (
+				FB00001234567890ABCDEF08 /* AuthService.swift */,
+				FB00001234567890ABCDEF09 /* FirestoreService.swift */,
+				FB00001234567890ABCDEF10 /* StorageService.swift */,
+				FBAH001AA00000001AABB0001 /* AuthServiceHolder.swift */,
+			);
+			path = Firebase;
+			sourceTree = "<group>";
+		};
+		FDC7D01BE5224383A9F07A92 /* Speech */ = {
+			isa = PBXGroup;
+			children = (
+				ED18CF3872CB4B8DB7E9697D /* SpeechSynthesizerService.swift */,
+			);
+			path = Speech;
+			sourceTree = "<group>";
+		};
+		FMLYGRP00000001AABB0001 /* Family */ = {
+			isa = PBXGroup;
+			children = (
+				FMLY001AA00000001AABB001 /* FamilyLinkingViews.swift */,
+			);
+			name = Family;
+			path = Janarym/Features/Family;
+			sourceTree = SOURCE_ROOT;
+		};
+		HAPTGRP0000001AABB0001 /* Haptic */ = {
+			isa = PBXGroup;
+			children = (
+				HAPT001AA00000001AABB001 /* HapticService.swift */,
+			);
+			name = Haptic;
+			path = Janarym/Core/Haptic;
+			sourceTree = SOURCE_ROOT;
+		};
+		MEDGRP000ROOT00000000000 /* MedCard */ = {
+			isa = PBXGroup;
+			children = (
+				MEDGRP001MOD000000000001 /* Models */,
+				MEDGRP002SVC000000000002 /* Services */,
+				MEDGRP003VML000000000003 /* ViewModels */,
+				MEDGRP004VWS000000000004 /* Views */,
+			);
+			name = MedCard;
+			path = Janarym/Features/MedCard;
+			sourceTree = SOURCE_ROOT;
+		};
+		MEDGRP001MOD000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				MEDCRD001AAA0001AABB0001 /* MedCardModel.swift */,
+				MEDCRD002BBB0002BBCC0002 /* MedicationModel.swift */,
+			);
+			name = Models;
+			path = Janarym/Features/MedCard/Models;
+			sourceTree = SOURCE_ROOT;
+		};
+		MEDGRP002SVC000000000002 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				MEDCRD003CCC0003CCDD0003 /* MedCardRepository.swift */,
+			);
+			name = Services;
+			path = Janarym/Features/MedCard/Services;
+			sourceTree = SOURCE_ROOT;
+		};
+		MEDGRP003VML000000000003 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				MEDCRD004DDD0004DDEE0004 /* MedCardViewModel.swift */,
+			);
+			name = ViewModels;
+			path = Janarym/Features/MedCard/ViewModels;
+			sourceTree = SOURCE_ROOT;
+		};
+		MEDGRP004VWS000000000004 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				MEDCRD005EEE0005EEFF0005 /* EmergencyOverlayView.swift */,
+				MEDCRD006FFF0006FF000006 /* MedCardScreen.swift */,
+				MEDCRD007AAA0007AABB0007 /* MedicationScanView.swift */,
+			);
+			name = Views;
+			path = Janarym/Features/MedCard/Views;
+			sourceTree = SOURCE_ROOT;
+		};
+		MENT001AA00000001AABB0001 /* Mentor */ = {
+			isa = PBXGroup;
+			children = (
+				DASH002BB00000002BBCC0002 /* MentorDashboardView.swift */,
+			);
+			path = Mentor;
+			sourceTree = "<group>";
+		};
+		PERSGRP0000001AABB0001 /* Personality */ = {
+			isa = PBXGroup;
+			children = (
+				JVCE001AA00000001AABB001 /* JanarymVoice.swift */,
+			);
+			name = Personality;
+			path = Janarym/Core/Personality;
+			sourceTree = SOURCE_ROOT;
+		};
+		PRES005EE00000005EEFF0005 /* Presence */ = {
+			isa = PBXGroup;
+			children = (
+				PRES001AA00000001AABB0001 /* UserPresenceService.swift */,
+				PRES003CC00000003CCDD0003 /* SOSManager.swift */,
+			);
+			path = Presence;
+			sourceTree = "<group>";
+		};
+		SETTGRP00000001AABB0001 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				SETT001AA00000001AABB001 /* SettingsView.swift */,
+			);
+			name = Settings;
+			path = Janarym/Features/Settings;
+			sourceTree = SOURCE_ROOT;
+		};
+		SUB005EE00000005EEFF0005 /* Subscription */ = {
+			isa = PBXGroup;
+			children = (
+				SUB003CC00000003CCDD0003 /* PaywallView.swift */,
+			);
+			path = Subscription;
+			sourceTree = "<group>";
+		};
+		SUB006FF00000006FF000006 /* Subscription */ = {
+			isa = PBXGroup;
+			children = (
+				SUB001AA00000001AABB0001 /* SubscriptionManager.swift */,
+			);
+			path = Subscription;
+			sourceTree = "<group>";
+		};
+		VCMDGRP0000001AABB0001 /* VoiceCommand */ = {
+			isa = PBXGroup;
+			children = (
+				VCMD001AA00000001AABB001 /* VoiceCommandService.swift */,
+			);
+			name = VoiceCommand;
+			path = Janarym/Services/VoiceCommand;
+			sourceTree = SOURCE_ROOT;
+		};
+		VR0003CC00000003CCDD0003 /* VR */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = VR;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A0B3C76B7C6540B6A99A3A9C /* Janarym */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F25061A7429946F5852E28F6 /* Build configuration list for PBXNativeTarget "Janarym" */;
+			buildPhases = (
+				17F907C33A2542B685334E91 /* Sources */,
+				B27B9A8F12BF41BE953AFF57 /* Resources */,
+				EB60A09F570B4DDA9134E7F2 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Janarym;
+			packageProductDependencies = (
+				FB00001234567890ABCDEF02 /* FirebaseAuth */,
+				FB00001234567890ABCDEF03 /* FirebaseFirestore */,
+				FB00001234567890ABCDEF04 /* FirebaseStorage */,
+				WR00001234567890ABCDEF02 /* WebRTC */,
+			);
+			productName = Janarym;
+			productReference = A08C6043DCA5471A9E7375A8 /* Janarym.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D5A7E1FC7EA045F0BF220A3A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					A0B3C76B7C6540B6A99A3A9C = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = E88A8CF45EF74E4BAC847D48 /* Build configuration list for PBXProject "Janarym" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F8E8FC86022D4A5F99B04BF5;
+			packageReferences = (
+				FB00001234567890ABCDEF01 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				WR00001234567890ABCDEF01 /* XCRemoteSwiftPackageReference "WebRTC" */,
+			);
+			productRefGroup = 83F951D98C3B4056BC5823BF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A0B3C76B7C6540B6A99A3A9C /* Janarym */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B27B9A8F12BF41BE953AFF57 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B6331FEA89B14983A0C1175A /* Secrets.plist in Resources */,
+				FB00001234567890ABCDEF16 /* GoogleService-Info.plist in Resources */,
+				0D492C4D39C04BD1A79FCE42 /* Secrets.example.plist in Resources */,
+				SK001AA00000001AABB0001 /* Janarym.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		17F907C33A2542B685334E91 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				SUB002BB00000002BBCC0002 /* SubscriptionManager.swift in Sources */,
+				SUB004DD00000004DDEE0004 /* PaywallView.swift in Sources */,
+				BBA1B2E8E9E04829819B923D /* JanarymApp.swift in Sources */,
+				C63760F0FC0449F8A18EC006 /* RootView.swift in Sources */,
+				1CBCA979FD744856A6B2C758 /* AppLifecycleCoordinator.swift in Sources */,
+				A2E14F24B9324C3486EBD242 /* AppConfig.swift in Sources */,
+				DF862E8102F4475081F71BDA /* AudioSessionManager.swift in Sources */,
+				D709F964124B46FABE81A422 /* AppError.swift in Sources */,
+				1CD614CE2F700FBC00837B68 /* LocationService.swift in Sources */,
+				C87F745868B74A8FA8147061 /* AssistantMode.swift in Sources */,
+				3265B8A94CAC43AF806A2597 /* LanguageResolver.swift in Sources */,
+				5FADFAF4DDAC43AA89ACB6A2 /* StringNormalizer.swift in Sources */,
+				3487AED7E6DE4678B3C4BFD4 /* CameraService.swift in Sources */,
+				AFE3195F2CCD45B4A7D6F634 /* CameraPreviewView.swift in Sources */,
+				3E0D302E7D4541EAAE70EFA4 /* PermissionManager.swift in Sources */,
+				4C15E6BBD1E14E37B7BBE14F /* PermissionsView.swift in Sources */,
+				259A8432B25B40A4B6EF7E61 /* AssistantCoordinator.swift in Sources */,
+				E23A9D72226E4CFDAB7465BA /* ModesSheetView.swift in Sources */,
+				69CF0799AC9D4A7A995C0855 /* SpeechSynthesizerService.swift in Sources */,
+				FB00001234567890ABCDEF11 /* AuthService.swift in Sources */,
+				FB00001234567890ABCDEF12 /* FirestoreService.swift in Sources */,
+				FB00001234567890ABCDEF13 /* StorageService.swift in Sources */,
+				AUTH003CC00000003CCDD0003 /* LoginView.swift in Sources */,
+				AUTH004DD00000004DDEE0004 /* ApplicationView.swift in Sources */,
+				DASH003CC00000003CCDD0003 /* AdminDashboardView.swift in Sources */,
+				DASH004DD00000004DDEE0004 /* MentorDashboardView.swift in Sources */,
+				AUTH006FF00000006FF000006 /* PendingApprovalView.swift in Sources */,
+				DASH006FF00000006FF000006 /* CreateUserView.swift in Sources */,
+				FA01234567890ABCDEF01234 /* OnboardingStore.swift in Sources */,
+				FA01234567890ABCDEF05678 /* OnboardingView.swift in Sources */,
+				PRES002BB00000002BBCC0002 /* UserPresenceService.swift in Sources */,
+				PRES004DD00000004DDEE0004 /* SOSManager.swift in Sources */,
+				OAIRT002BB00000002BBCC002 /* OpenAIRealtimeService.swift in Sources */,
+				FBAH002BB00000002BBCC0002 /* AuthServiceHolder.swift in Sources */,
+				FMLY002BB00000002BBCC002 /* FamilyLinkingViews.swift in Sources */,
+				MEDBLD001AAA0001AABB0001 /* MedCardModel.swift in Sources */,
+				MEDBLD002BBB0002BBCC0002 /* MedicationModel.swift in Sources */,
+				MEDBLD003CCC0003CCDD0003 /* MedCardRepository.swift in Sources */,
+				MEDBLD004DDD0004DDEE0004 /* MedCardViewModel.swift in Sources */,
+				MEDBLD005EEE0005EEFF0005 /* EmergencyOverlayView.swift in Sources */,
+				MEDBLD006FFF0006FF000006 /* MedCardScreen.swift in Sources */,
+				MEDBLD007AAA0007AABB0007 /* MedicationScanView.swift in Sources */,
+				SETT002BB00000002BBCC002 /* SettingsView.swift in Sources */,
+				VCMD002BB00000002BBCC002 /* VoiceCommandService.swift in Sources */,
+				CHLD002BB00000002BBCC002 /* ChildMainView.swift in Sources */,
+				JVCE002BB00000002BBCC002 /* JanarymVoice.swift in Sources */,
+				HAPT002BB00000002BBCC002 /* HapticService.swift in Sources */,
+				BLEL002BB00000002BBCC002 /* BLELinkingService.swift in Sources */,
+				ESP32002BB00000002BBCC002 /* ESP32CameraService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		155D5F7339414661BAC2087D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		58EF63ECC2B4472C931D9DA1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D884K4V78A;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Janarym/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.Janarym-kz";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A6A9B5651B17403A8B85FD37 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D884K4V78A;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Janarym/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.Janarym-kz";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B8C5E856CAA54882A65141D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E88A8CF45EF74E4BAC847D48 /* Build configuration list for PBXProject "Janarym" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B8C5E856CAA54882A65141D6 /* Debug */,
+				155D5F7339414661BAC2087D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F25061A7429946F5852E28F6 /* Build configuration list for PBXNativeTarget "Janarym" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A6A9B5651B17403A8B85FD37 /* Debug */,
+				58EF63ECC2B4472C931D9DA1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		FB00001234567890ABCDEF01 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+		WR00001234567890ABCDEF01 /* XCRemoteSwiftPackageReference "WebRTC" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/stasel/WebRTC.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 125.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		FB00001234567890ABCDEF02 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FB00001234567890ABCDEF01 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		FB00001234567890ABCDEF03 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FB00001234567890ABCDEF01 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		FB00001234567890ABCDEF04 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FB00001234567890ABCDEF01 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		WR00001234567890ABCDEF02 /* WebRTC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = WR00001234567890ABCDEF01 /* XCRemoteSwiftPackageReference "WebRTC" */;
+			productName = WebRTC;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D5A7E1FC7EA045F0BF220A3A /* Project object */;
+}
