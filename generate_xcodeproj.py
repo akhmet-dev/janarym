@@ -41,34 +41,34 @@ PRODUCT_FILE_UID      = uid()
 
 # ── Source files ───────────────────────────────────────────────────────────────
 sources = [
-    ("JanarymApp.swift",                  "Janarym/App/JanarymApp.swift",                      APP_GROUP_UID),
-    ("RootView.swift",                    "Janarym/App/RootView.swift",                         APP_GROUP_UID),
-    ("AppLifecycleCoordinator.swift",     "Janarym/App/AppLifecycleCoordinator.swift",          APP_GROUP_UID),
-    ("AppConfig.swift",                   "Janarym/Core/AppConfig.swift",                       CORE_GROUP_UID),
-    ("AudioSessionManager.swift",         "Janarym/Core/AudioSessionManager.swift",              CORE_GROUP_UID),
-    ("AppError.swift",                    "Janarym/Core/AppError.swift",                        CORE_GROUP_UID),
-    ("AssistantMode.swift",               "Janarym/Core/AssistantMode.swift",                   CORE_GROUP_UID),
-    ("LanguageResolver.swift",            "Janarym/Core/LanguageResolver.swift",                CORE_GROUP_UID),
-    ("StringNormalizer.swift",            "Janarym/Core/StringNormalizer.swift",                CORE_GROUP_UID),
-    ("CameraService.swift",               "Janarym/Features/Camera/CameraService.swift",        CAM_GROUP_UID),
-    ("CameraPreviewView.swift",           "Janarym/Features/Camera/CameraPreviewView.swift",    CAM_GROUP_UID),
-    ("PermissionManager.swift",           "Janarym/Features/Permissions/PermissionManager.swift", PERM_GROUP_UID),
-    ("PermissionsView.swift",             "Janarym/Features/Permissions/PermissionsView.swift", PERM_GROUP_UID),
-    ("AssistantCoordinator.swift",        "Janarym/Features/Assistant/AssistantCoordinator.swift", ASST_GROUP_UID),
-    ("ConversationStore.swift",           "Janarym/Features/Assistant/ConversationStore.swift", ASST_GROUP_UID),
-    ("SpeechRecorder.swift",              "Janarym/Features/Assistant/SpeechRecorder.swift",    ASST_GROUP_UID),
-    ("WakeWordListener.swift",            "Janarym/Features/Assistant/WakeWordListener.swift",  ASST_GROUP_UID),
-    ("ModesSheetView.swift",              "Janarym/Features/Modes/ModesSheetView.swift",         MODES_GROUP_UID),
-    ("OpenAIRealtimeService.swift",       "Janarym/Services/OpenAI/OpenAIRealtimeService.swift",  OPENAI_GROUP_UID),
-    ("SpeechSynthesizerService.swift",    "Janarym/Services/Speech/SpeechSynthesizerService.swift", SPEECH_GROUP_UID),
+    ("JanarymApp.swift",                  "mobile/App/JanarymApp.swift",                      APP_GROUP_UID),
+    ("RootView.swift",                    "mobile/App/RootView.swift",                         APP_GROUP_UID),
+    ("AppLifecycleCoordinator.swift",     "mobile/App/AppLifecycleCoordinator.swift",          APP_GROUP_UID),
+    ("AppConfig.swift",                   "mobile/Core/AppConfig.swift",                       CORE_GROUP_UID),
+    ("AudioSessionManager.swift",         "mobile/Core/AudioSessionManager.swift",              CORE_GROUP_UID),
+    ("AppError.swift",                    "mobile/Core/AppError.swift",                        CORE_GROUP_UID),
+    ("AssistantMode.swift",               "mobile/Core/AssistantMode.swift",                   CORE_GROUP_UID),
+    ("LanguageResolver.swift",            "mobile/Core/LanguageResolver.swift",                CORE_GROUP_UID),
+    ("StringNormalizer.swift",            "mobile/Core/StringNormalizer.swift",                CORE_GROUP_UID),
+    ("CameraService.swift",               "mobile/Features/Camera/CameraService.swift",        CAM_GROUP_UID),
+    ("CameraPreviewView.swift",           "mobile/Features/Camera/CameraPreviewView.swift",    CAM_GROUP_UID),
+    ("PermissionManager.swift",           "mobile/Features/Permissions/PermissionManager.swift", PERM_GROUP_UID),
+    ("PermissionsView.swift",             "mobile/Features/Permissions/PermissionsView.swift", PERM_GROUP_UID),
+    ("AssistantCoordinator.swift",        "mobile/Features/Assistant/AssistantCoordinator.swift", ASST_GROUP_UID),
+    ("ConversationStore.swift",           "mobile/Features/Assistant/ConversationStore.swift", ASST_GROUP_UID),
+    ("SpeechRecorder.swift",              "mobile/Features/Assistant/SpeechRecorder.swift",    ASST_GROUP_UID),
+    ("WakeWordListener.swift",            "mobile/Features/Assistant/WakeWordListener.swift",  ASST_GROUP_UID),
+    ("ModesSheetView.swift",              "mobile/Features/Modes/ModesSheetView.swift",         MODES_GROUP_UID),
+    ("OpenAIRealtimeService.swift",       "mobile/Services/OpenAI/OpenAIRealtimeService.swift",  OPENAI_GROUP_UID),
+    ("SpeechSynthesizerService.swift",    "mobile/Services/Speech/SpeechSynthesizerService.swift", SPEECH_GROUP_UID),
 ]
 
 resources = [
-    ("Secrets.plist",         "Janarym/Resources/Secrets.plist",         RES_GROUP_UID),
-    ("Secrets.example.plist", "Janarym/Resources/Secrets.example.plist", RES_GROUP_UID),
+    ("Secrets.plist",         "mobile/Resources/Secrets.plist",         RES_GROUP_UID),
+    ("Secrets.example.plist", "mobile/Resources/Secrets.example.plist", RES_GROUP_UID),
 ]
 
-info_plist_path = "Janarym/Resources/Info.plist"
+info_plist_path = "mobile/Resources/Info.plist"
 INFO_PLIST_UID = uid()
 
 # Assign UIDs
@@ -160,7 +160,7 @@ L("\t\t\t);")
 L("\t\t\tsourceTree = \"<group>\";")
 L("\t\t};")
 L()
-# Janarym wrapper group (path = Janarym)
+# Janarym wrapper group (path = mobile)
 L(f"\t\t{JANARYM_GROUP_UID} /* Janarym */ = {{")
 L("\t\t\tisa = PBXGroup;")
 L("\t\t\tchildren = (")
@@ -170,7 +170,7 @@ L(f"\t\t\t\t{FEATURES_GROUP_UID} /* Features */,")
 L(f"\t\t\t\t{SVC_GROUP_UID} /* Services */,")
 L(f"\t\t\t\t{RES_GROUP_UID} /* Resources */,")
 L("\t\t\t);")
-L("\t\t\tpath = Janarym;")
+L("\t\t\tpath = mobile;")
 L("\t\t\tsourceTree = \"<group>\";")
 L("\t\t};")
 
@@ -521,14 +521,14 @@ tgt_common_settings = f"""			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 			DEVELOPMENT_TEAM = "";
 			ENABLE_PREVIEWS = YES;
 			GENERATE_INFOPLIST_FILE = NO;
-			INFOPLIST_FILE = Janarym/Resources/Info.plist;
+			INFOPLIST_FILE = mobile/Resources/Info.plist;
 			IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 			LD_RUNPATH_SEARCH_PATHS = (
 				"$(inherited)",
 				"@executable_path/Frameworks",
 			);
 			MARKETING_VERSION = 1.0;
-			PRODUCT_BUNDLE_IDENTIFIER = "com.example.Janarym";
+			PRODUCT_BUNDLE_IDENTIFIER = "com.example.Janarym-AI";
 			PRODUCT_NAME = "$(TARGET_NAME)";
 			SUPPORTS_MACCATALYST = NO;
 			SWIFT_EMIT_LOC_STRINGS = YES;

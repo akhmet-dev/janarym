@@ -4,7 +4,10 @@ WebRTC SPM Injector for Janarym.xcodeproj
 Adds stasel/WebRTC via Swift Package Manager
 """
 
-PBXPROJ = "/Users/devloperenactus/Desktop/Janarym AI/Janarym.xcodeproj/project.pbxproj"
+import os
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+PBXPROJ = os.path.join(BASE, "Janarym.xcodeproj/project.pbxproj")
 
 PKG_REF      = "WR00001234567890ABCDEF01"
 WEBRTC_DEP   = "WR00001234567890ABCDEF02"

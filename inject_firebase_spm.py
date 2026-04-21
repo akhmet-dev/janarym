@@ -6,7 +6,10 @@ Adds FirebaseAuth, FirebaseFirestore, FirebaseStorage via Swift Package Manager
 
 import re
 
-PBXPROJ = "/Users/devloperenactus/Desktop/Janarym AI/Janarym.xcodeproj/project.pbxproj"
+import os
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+PBXPROJ = os.path.join(BASE, "Janarym.xcodeproj/project.pbxproj")
 
 PKG_REF         = "FB00001234567890ABCDEF01"
 AUTH_DEP        = "FB00001234567890ABCDEF02"
@@ -51,10 +54,10 @@ content = content.replace(
 content = content.replace(
     "/* End PBXFileReference section */",
     (
-        f"\t\t{AUTH_FILE_REF} /* AuthService.swift */ = {{isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AuthService.swift; path = Janarym/Services/Firebase/AuthService.swift; sourceTree = SOURCE_ROOT; }};\n"
-        f"\t\t{FIRESTORE_FILE_REF} /* FirestoreService.swift */ = {{isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FirestoreService.swift; path = Janarym/Services/Firebase/FirestoreService.swift; sourceTree = SOURCE_ROOT; }};\n"
-        f"\t\t{STORAGE_FILE_REF} /* StorageService.swift */ = {{isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StorageService.swift; path = Janarym/Services/Firebase/StorageService.swift; sourceTree = SOURCE_ROOT; }};\n"
-        f"\t\t{GSERVICE_REF} /* GoogleService-Info.plist */ = {{isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = \"GoogleService-Info.plist\"; path = \"Janarym/App/GoogleService-Info.plist\"; sourceTree = SOURCE_ROOT; }};\n"
+        f"\t\t{AUTH_FILE_REF} /* AuthService.swift */ = {{isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AuthService.swift; path = mobile/Services/Firebase/AuthService.swift; sourceTree = SOURCE_ROOT; }};\n"
+        f"\t\t{FIRESTORE_FILE_REF} /* FirestoreService.swift */ = {{isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FirestoreService.swift; path = mobile/Services/Firebase/FirestoreService.swift; sourceTree = SOURCE_ROOT; }};\n"
+        f"\t\t{STORAGE_FILE_REF} /* StorageService.swift */ = {{isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StorageService.swift; path = mobile/Services/Firebase/StorageService.swift; sourceTree = SOURCE_ROOT; }};\n"
+        f"\t\t{GSERVICE_REF} /* GoogleService-Info.plist */ = {{isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = \"GoogleService-Info.plist\"; path = \"mobile/App/GoogleService-Info.plist\"; sourceTree = SOURCE_ROOT; }};\n"
         "/* End PBXFileReference section */"
     )
 )
