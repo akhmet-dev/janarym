@@ -39,4 +39,25 @@ I have performed a multifaced, deep audit of the entire repository (1000+ files)
 
 ---
 
+## 🔍 Technical Deep-Dive & Surgical Context
+*For the implementation agent: These are specific locations of "fragile" code identified by the audit swarms:*
+
+### 📱 Mobile (iOS)
+- **`AssistantCoordinator.swift`**: Look for `asyncAfter(deadline: .now() + 0.2)`. This magic delay for camera activation is brittle and needs a state-driven replacement.
+- **`MedCardRepository.swift`**: Currently uses `UserDefaults.standard` for medical data. This MUST be migrated to the Keychain.
+- **`AppError.swift`**: Lacks English localization; decoupled error reporting is needed for the visually impaired.
+
+### 🌐 Backend
+- **`workers/openai-proxy/index.js`**:
+    - **Security**: Lacks an API key check (anyone can use your budget).
+    - **Performance**: Uses a manual `for` loop for Base64 binary conversion. Replace with `Uint8Array` or a native buffer utility.
+    - **Latency**: The Whisper -> GPT -> TTS chain is sequential. Propose a migration to the **OpenAI Realtime WebSocket API**.
+
+### 🔌 Firmware (ESP32)
+- **`firmware/src/main.cpp`**: 
+    - The MJPEG stream loop is "greedy." Add a `delay()` or frame-pacing logic to target 20-30 FPS to prevent thermal throttling.
+    - Wi-Fi credentials are in `secrets.h`. Migrate these to **NVS (Non-Volatile Storage)** to allow for dynamic provisioning.
+
+---
+
 **Objective for next turn:** "Start by analyzing the CRITICAL issues in the 3 audit reports and propose a multi-phase implementation plan for Phase 1 (Security Hardening)."
