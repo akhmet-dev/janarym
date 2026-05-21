@@ -10,7 +10,7 @@ class AppConfig {
 
   static String openAIAPIKey = const String.fromEnvironment(
     'OPENAI_API_KEY',
-    defaultValue: 'OPENAI_API_KEY_PLACEHOLDER',
+    defaultValue: '',
   );
 
   static String yandexMapKitAPIKey = const String.fromEnvironment(
